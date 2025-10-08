@@ -22,7 +22,7 @@ namespace Day01.Models
 
         public override string ToString()
         {
-            return $"Id:{ReviewId}, VoterName:{VoterName}, NumStars:{NumStars}, Comment:{Comment}, BookId:{BookId}";
+            return $"Id:{ReviewId}, VoterName:{VoterName}, NumStars:{NumStars}, Comment:{Comment}";
         }
     }
 }
