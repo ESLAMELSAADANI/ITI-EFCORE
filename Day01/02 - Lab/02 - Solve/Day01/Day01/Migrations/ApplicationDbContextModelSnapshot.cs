@@ -89,7 +89,7 @@ namespace Day01.Migrations
                     b.HasData(
                         new
                         {
-                            BookId = -1,
+                            BookId = 1,
                             Description = "C++ As Should Be!",
                             ImageUrl = "any.com",
                             Price = 150m,
@@ -99,7 +99,7 @@ namespace Day01.Migrations
                         },
                         new
                         {
-                            BookId = -2,
+                            BookId = 2,
                             Description = "C# In Practice!",
                             ImageUrl = "any.com",
                             Price = 190m,
@@ -109,7 +109,7 @@ namespace Day01.Migrations
                         },
                         new
                         {
-                            BookId = -3,
+                            BookId = 3,
                             Description = "Java Java Java!",
                             ImageUrl = "any.com",
                             Price = 200m,
@@ -119,7 +119,7 @@ namespace Day01.Migrations
                         },
                         new
                         {
-                            BookId = -4,
+                            BookId = 4,
                             Description = "Python Crazy Lang!",
                             ImageUrl = "any.com",
                             Price = 720m,
@@ -129,7 +129,7 @@ namespace Day01.Migrations
                         },
                         new
                         {
-                            BookId = -5,
+                            BookId = 5,
                             Description = "It's Not Singer Ruby!",
                             ImageUrl = "any.com",
                             Price = 170m,
@@ -139,7 +139,7 @@ namespace Day01.Migrations
                         },
                         new
                         {
-                            BookId = -6,
+                            BookId = 6,
                             Description = "R Is Modern Lang!",
                             ImageUrl = "any.com",
                             Price = 390m,
@@ -149,7 +149,7 @@ namespace Day01.Migrations
                         },
                         new
                         {
-                            BookId = -7,
+                            BookId = 7,
                             Description = "HTML Is Not Language!",
                             ImageUrl = "any.com",
                             Price = 400m,
@@ -159,7 +159,7 @@ namespace Day01.Migrations
                         },
                         new
                         {
-                            BookId = -8,
+                            BookId = 8,
                             Description = "JS Is More Crazy Than Python!",
                             ImageUrl = "any.com",
                             Price = 350m,
