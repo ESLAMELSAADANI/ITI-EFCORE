@@ -17,4 +17,10 @@
     </PackageReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessLogicClassLibrary\BusinessLogicClassLibrary.csproj" />
+    <ProjectReference Include="..\DAL_ClassLibrary\DAL_ClassLibrary.csproj" />
+    <ProjectReference Include="..\ModelsClassLibrary\ModelsClassLibrary.csproj" />
+  </ItemGroup>
+
 </Project>

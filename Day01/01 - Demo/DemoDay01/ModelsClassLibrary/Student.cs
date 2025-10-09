@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DemoDay01.Models
+namespace ModelsClassLibrary
 {
     public class Student//Represent table in DB
     {

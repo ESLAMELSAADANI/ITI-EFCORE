@@ -1,4 +1,4 @@
-﻿using DemoDay01.Models;
+﻿using ModelsClassLibrary;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 using System;
@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DemoDay01.DAL
+namespace DAL_ClassLibrary
 {
     public class ApplicationDbContext : DbContext
     {
